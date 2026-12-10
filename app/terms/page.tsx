@@ -1,11 +1,28 @@
+import type { Metadata } from "next";
 import React from "react";
 import PageHero from "@/components/shared/PageHero";
 import { images } from "@/constant";
 import Footer from "@/components/layout/Footer";
+import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
+
+export const metadata: Metadata = {
+  title: "Terms of Service",
+  description:
+    "Review the Oga Mechanic Global Terms of Service governing use of our website, mobile app, mechanic bookings, and automotive services.",
+  alternates: {
+    canonical: "/terms",
+  },
+};
 
 const TermsPage = () => {
   return (
     <main className="bg-white">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Terms of Service", path: "/terms" },
+        ]}
+      />
       <PageHero image={images.abouthero} title="Terms of Service" />
       
       <section className="relative py-20 lg:py-28">

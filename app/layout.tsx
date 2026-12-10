@@ -6,8 +6,6 @@ import Providers from "./providers";
 import { Toaster } from "react-hot-toast";
 import SmoothScroller from "@/components/layout/SmoothScroller";
 import BackToTop from "@/components/ui/BackToTop";
-import { icons } from "@/constant";
-import ChatWidget from "@/components/ui/ChatWidget";
 import JsonLd from "@/components/seo/JsonLd";
 
 const firaSans = Fira_Sans({
@@ -23,51 +21,54 @@ const geist = Geist({
   display: "swap",
 });
 
+export const SITE_URL = "https://www.ogamechanic.org";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ogamechanic.org"),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "Oga Mechanic Global - Your Ultimate Auto Hub",
-    template: "%s | Oga Mechanic Global"
+    default: "Oga Mechanic Global - Auto Repair, Car Marketplace & Mobility in Nigeria",
+    template: "%s | Oga Mechanic Global",
   },
-  description: "The complete automobile experience in Nigeria. Buy & sell cars, find expert mechanics, book rides, rent vehicles, and get 24/7 towing services.",
-  keywords: ["mechanic", "auto repair", "buy cars", "sell cars", "ride booking", "nigeria", "auto parts", "car rental", "towing service", "vehicle maintenance"],
-  authors: [{ name: "Oga Mechanic Team" }],
+  description:
+    "Africa's complete automotive and mobility platform in Nigeria. Find verified mechanics, 24/7 towing, buy & sell cars and genuine spare parts, rent vehicles, and book rides in one app.",
+  keywords: [
+    "Oga Mechanic",
+    "mechanic in Nigeria",
+    "auto repair Lagos",
+    "verified mechanic near me",
+    "24/7 car towing Nigeria",
+    "emergency roadside assistance Lagos",
+    "buy and sell cars Nigeria",
+    "genuine auto spare parts Nigeria",
+    "car rental Lagos",
+    "ride booking Nigeria",
+    "vehicle maintenance Nigeria",
+  ],
+  authors: [{ name: "Oga Mechanic Global", url: SITE_URL }],
   creator: "Oga Mechanic Global",
   publisher: "Oga Mechanic Global",
+  applicationName: "Oga Mechanic Global",
   formatDetection: {
     email: false,
     address: false,
     telephone: false,
   },
   openGraph: {
-    title: "Oga Mechanic Global - Your Ultimate Auto Hub",
-    description: "The complete automobile experience. Buy & sell cars, find expert mechanics, rental, gas supply, and book rides.",
-    url: "https://ogamechanic.org",
+    title: "Oga Mechanic Global - Auto Repair, Car Marketplace & Mobility in Nigeria",
+    description:
+      "Find verified mechanics, 24/7 emergency towing, buy & sell cars and genuine spare parts, rent vehicles, and book rides — all in one app.",
+    url: SITE_URL,
     siteName: "Oga Mechanic Global",
     locale: "en_NG",
     type: "website",
-    images: [
-      {
-        url: "/opengraph-image.png", // Start serving this dynamically if needed, or put a static file in public
-        width: 1200,
-        height: 630,
-        alt: "Oga Mechanic Global - Your Ultimate Auto Hub",
-      },
-      {
-        url: icons.logo.src,
-        width: 800,
-        height: 600,
-        alt: "Oga Mechanic Logo",
-      }
-    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Oga Mechanic Global - Your Ultimate Auto Hub",
-    description: "The complete automobile experience. Buy & sell cars, find expert mechanics, rental, gas supply, and book rides.",
-    site: "@ogamechanic", // Update with actual handle if available
-    creator: "@ogamechanic",
-    images: [icons.logo.src], // Ideally use a large landscape image
+    title: "Oga Mechanic Global - Auto Repair, Car Marketplace & Mobility in Nigeria",
+    description:
+      "Find verified mechanics, 24/7 emergency towing, buy & sell cars and spare parts, rent vehicles, and book rides in one app.",
+    site: "@ogamechanicglobal",
+    creator: "@ogamechanicglobal",
   },
   robots: {
     index: true,
@@ -75,13 +76,10 @@ export const metadata: Metadata = {
     googleBot: {
       index: true,
       follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
     },
-  },
-  alternates: {
-    canonical: "https://ogamechanic.org",
   },
   category: "automotive",
 };
@@ -89,8 +87,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  maximumScale: 1,
-  themeColor: "#D10000", // Updated to match brand red
+  themeColor: "#D10000",
 };
 
 export default function RootLayout({
@@ -99,15 +96,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en-NG">
       <body
         className={`${firaSans.variable} ${geist.variable} antialiased font-sans`}
       >
+        <JsonLd />
         <Providers>
           <SmoothScroller>
             <Header />
             {children}
-            <JsonLd />
             {/* <TawkTo /> */}
             {/* <ChatWidget /> */}
             <Toaster position="top-center" reverseOrder={false} />

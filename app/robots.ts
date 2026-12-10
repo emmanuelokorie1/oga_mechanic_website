@@ -1,13 +1,16 @@
-import { MetadataRoute } from 'next';
+import { MetadataRoute } from "next";
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = 'https://ogamechanic.org';
+  const baseUrl = "https://www.ogamechanic.org";
   return {
-    rules: {
-      userAgent: '*',
-      allow: '/',
-      disallow: ['/private/'], // Example disallowed route
-    },
+    rules: [
+      {
+        userAgent: "*",
+        allow: "/",
+        disallow: ["/api/", "/verify-otp"],
+      },
+    ],
     sitemap: `${baseUrl}/sitemap.xml`,
+    host: baseUrl,
   };
 }
