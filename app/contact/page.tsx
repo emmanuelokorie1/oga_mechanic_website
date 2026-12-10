@@ -9,7 +9,7 @@ import { BreadcrumbJsonLd, JsonLdScript } from "@/components/seo/JsonLd";
 export const metadata: Metadata = {
   title: "Contact Us & FAQs",
   description:
-    "Get in touch with Oga Mechanic Global in Lagos, Nigeria. Reach our support team by phone or email, send us a message, or browse frequently asked questions.",
+    "Get in touch with Oga Mechanic Global in Abuja, Nigeria. Reach our support team by phone or email, send us a message, or browse frequently asked questions.",
   alternates: {
     canonical: "/contact",
   },

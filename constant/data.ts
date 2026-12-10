@@ -1,8 +1,8 @@
 import { Mail, MapPin, Phone } from "lucide-react";
-export const email = "ogamechanicglobal@gmail.com";
+export const email = "admin@ogamechanic.org";
 export const phone = "+234 706 755 6753";
 export const phone2 = "+234 706 755 6753";
-export const address = "29 Berkley Street, Lagos Island, Lagos.";
+export const address = "No. 4, Panama Street, Elbe Close, Maitama, Abuja, FCT, Nigeria";
 
 export const socialLinks = [
     { label: "Facebook", href: "https://www.facebook.com/ogamechanicglobal", icon: "Facebook" },
