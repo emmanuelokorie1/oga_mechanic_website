@@ -7,6 +7,7 @@ const postalAddress = {
   streetAddress: "No. 4, Panama Street, Elbe Close, Maitama",
   addressLocality: "Abuja",
   addressRegion: "Federal Capital Territory",
+  postalCode: "900271",
   addressCountry: "NG",
 };
 
