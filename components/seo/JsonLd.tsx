@@ -41,9 +41,17 @@ const JsonLd = () => {
         "@id": `${SITE_URL}/#organization`,
         name: "Oga Mechanic Global",
         url: SITE_URL,
+        image: `${SITE_URL}/opengraph-image`,
         logo: {
           "@type": "ImageObject",
           url: `${SITE_URL}/opengraph-image`,
+        },
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: address,
+          addressLocality: "Lagos Island",
+          addressRegion: "Lagos",
+          addressCountry: "NG",
         },
         email,
         telephone: phone,
