@@ -1,6 +1,14 @@
-import { address, email, phone, socialLinks } from "@/constant/data";
+import { email, phone, socialLinks } from "@/constant/data";
 
 const SITE_URL = "https://www.ogamechanic.org";
+
+const postalAddress = {
+  "@type": "PostalAddress",
+  streetAddress: "No. 4, Panama Street, Elbe Close, Maitama",
+  addressLocality: "Abuja",
+  addressRegion: "Federal Capital Territory",
+  addressCountry: "NG",
+};
 
 export function JsonLdScript({ data }: { data: Record<string, unknown> }) {
   return (
@@ -40,19 +48,15 @@ const JsonLd = () => {
         "@type": "Organization",
         "@id": `${SITE_URL}/#organization`,
         name: "Oga Mechanic Global",
+        legalName: "Oga Mechanic Global Concept Nigeria Limited",
+        foundingDate: "2022-08-19",
         url: SITE_URL,
         image: `${SITE_URL}/opengraph-image`,
         logo: {
           "@type": "ImageObject",
           url: `${SITE_URL}/opengraph-image`,
         },
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: address,
-          addressLocality: "Lagos Island",
-          addressRegion: "Lagos",
-          addressCountry: "NG",
-        },
+        address: postalAddress,
         email,
         telephone: phone,
         description:
@@ -71,18 +75,13 @@ const JsonLd = () => {
         "@type": "AutoRepair",
         "@id": `${SITE_URL}/#localbusiness`,
         name: "Oga Mechanic Global",
+        legalName: "Oga Mechanic Global Concept Nigeria Limited",
         url: SITE_URL,
         image: `${SITE_URL}/opengraph-image`,
         telephone: phone,
         email,
         priceRange: "$$",
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: address,
-          addressLocality: "Lagos Island",
-          addressRegion: "Lagos",
-          addressCountry: "NG",
-        },
+        address: postalAddress,
         areaServed: {
           "@type": "Country",
           name: "Nigeria",
