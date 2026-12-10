@@ -1,34 +1,100 @@
-import Script from 'next/script';
+import { address, email, phone, socialLinks } from "@/constant/data";
+
+const SITE_URL = "https://www.ogamechanic.org";
+
+export function JsonLdScript({ data }: { data: Record<string, unknown> }) {
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(data).replace(/</g, "\\u003c"),
+      }}
+    />
+  );
+}
+
+export function BreadcrumbJsonLd({
+  items,
+}: {
+  items: Array<{ name: string; path: string }>;
+}) {
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      item: `${SITE_URL}${item.path === "/" ? "" : item.path}`,
+    })),
+  };
+
+  return <JsonLdScript data={data} />;
+}
 
 const JsonLd = () => {
-    const jsonLd = {
-        "@context": "https://schema.org",
+  const graph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
         "@type": "Organization",
-        "name": "Oga Mechanic Global",
-        "url": "https://ogamechanic.org",
-        "logo": "https://ogamechanic.org/logo.png", // Ensure this path is correct or dynamic
-        "description": "The complete automobile experience in Nigeria. Buy & sell cars, find expert mechanics, and book rides.",
-        "sameAs": [
-            "https://facebook.com/ogamechanic", // Update with actual links
-            "https://twitter.com/ogamechanic",
-            "https://instagram.com/ogamechanic"
-        ],
-        "contactPoint": {
-            "@type": "ContactPoint",
-            "telephone": "+234-800-000-0000", // Update with actual supported number
-            "contactType": "Customer Service",
-            "areaServed": "NG",
-            "availableLanguage": "English"
-        }
-    };
+        "@id": `${SITE_URL}/#organization`,
+        name: "Oga Mechanic Global",
+        url: SITE_URL,
+        logo: {
+          "@type": "ImageObject",
+          url: `${SITE_URL}/opengraph-image`,
+        },
+        email,
+        telephone: phone,
+        description:
+          "Africa's complete automotive and mobility ecosystem connecting car owners, drivers, verified mechanics, towing services, spare parts, rentals, and car sales in Nigeria.",
+        sameAs: socialLinks.map((s) => s.href),
+        contactPoint: {
+          "@type": "ContactPoint",
+          telephone: phone,
+          email,
+          contactType: "customer service",
+          areaServed: "NG",
+          availableLanguage: ["English"],
+        },
+      },
+      {
+        "@type": "AutoRepair",
+        "@id": `${SITE_URL}/#localbusiness`,
+        name: "Oga Mechanic Global",
+        url: SITE_URL,
+        image: `${SITE_URL}/opengraph-image`,
+        telephone: phone,
+        email,
+        priceRange: "$$",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: address,
+          addressLocality: "Lagos Island",
+          addressRegion: "Lagos",
+          addressCountry: "NG",
+        },
+        areaServed: {
+          "@type": "Country",
+          name: "Nigeria",
+        },
+        sameAs: socialLinks.map((s) => s.href),
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        url: SITE_URL,
+        name: "Oga Mechanic Global",
+        publisher: {
+          "@id": `${SITE_URL}/#organization`,
+        },
+        inLanguage: "en-NG",
+      },
+    ],
+  };
 
-    return (
-        <Script
-            id="json-ld"
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
-    );
+  return <JsonLdScript data={graph} />;
 };
 
 export default JsonLd;

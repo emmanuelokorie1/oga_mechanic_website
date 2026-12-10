@@ -1,11 +1,28 @@
+import type { Metadata } from "next";
 import React from "react";
 import PageHero from "@/components/shared/PageHero";
 import { images } from "@/constant";
 import Footer from "@/components/layout/Footer";
+import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
+
+export const metadata: Metadata = {
+  title: "Privacy Policy",
+  description:
+    "Read the Oga Mechanic Global Privacy Policy to learn how we collect, use, store, and protect your personal data.",
+  alternates: {
+    canonical: "/privacy",
+  },
+};
 
 const PrivacyPage = () => {
   return (
     <main className="bg-white">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Privacy Policy", path: "/privacy" },
+        ]}
+      />
       <PageHero image={images.abouthero} title="Privacy Policy" />
       
       <section className="relative py-20 lg:py-28">

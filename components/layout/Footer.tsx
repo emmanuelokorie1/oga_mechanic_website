@@ -3,14 +3,28 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Linkedin, Instagram, Youtube, Facebook, Loader2 } from "lucide-react";
+import { ArrowRight, Linkedin, Instagram, Twitter, Facebook, Loader2 } from "lucide-react";
 import { images, icons, routes } from "@/constant";
+import { socialLinks } from "@/constant/data";
 import { motion } from "framer-motion";
 import toast from "react-hot-toast";
 
-const SocialLink = ({ href, icon: Icon, delay }: { href: string; icon: any, delay: number }) => (
+const SocialLink = ({
+  href,
+  icon: Icon,
+  label,
+  delay,
+}: {
+  href: string;
+  icon: any;
+  label: string;
+  delay: number;
+}) => (
   <motion.a
     href={href}
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label={`Follow Oga Mechanic Global on ${label}`}
     initial={{ opacity: 0, scale: 0.5 }}
     whileInView={{ opacity: 1, scale: 1 }}
     viewport={{ once: true }}
@@ -18,7 +32,7 @@ const SocialLink = ({ href, icon: Icon, delay }: { href: string; icon: any, dela
     whileHover={{ scale: 1.1, backgroundColor: "#DC2626" }}
     className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:text-white transition-all cursor-pointer"
   >
-    <Icon size={18} />
+    <Icon size={18} aria-hidden="true" />
   </motion.a>
 );
 
@@ -112,6 +126,7 @@ const Footer = () => {
             <div className="flex items-center gap-2 bg-black/40 border border-white/10 rounded-full p-2 pl-6 focus-within:border-red-500/50 transition-colors w-full">
               <input
                 type="email"
+                aria-label="Email address for newsletter"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Enter your email"
@@ -149,10 +164,30 @@ const Footer = () => {
 
             {/* Social Links */}
             <div className="flex gap-4">
-              <SocialLink href="#" icon={Linkedin} delay={0} />
-              <SocialLink href="#" icon={Instagram} delay={0.1} />
-              <SocialLink href="#" icon={Youtube} delay={0.2} />
-              <SocialLink href="#" icon={Facebook} delay={0.3} />
+              <SocialLink
+                href={socialLinks.find((s) => s.label === "LinkedIn")?.href || "https://www.linkedin.com/company/ogamechanicglobal"}
+                icon={Linkedin}
+                label="LinkedIn"
+                delay={0}
+              />
+              <SocialLink
+                href={socialLinks.find((s) => s.label === "Instagram")?.href || "https://www.instagram.com/ogamechanicglobal"}
+                icon={Instagram}
+                label="Instagram"
+                delay={0.1}
+              />
+              <SocialLink
+                href={socialLinks.find((s) => s.label === "Twitter")?.href || "https://twitter.com/ogamechanicglobal"}
+                icon={Twitter}
+                label="X / Twitter"
+                delay={0.2}
+              />
+              <SocialLink
+                href={socialLinks.find((s) => s.label === "Facebook")?.href || "https://www.facebook.com/ogamechanicglobal"}
+                icon={Facebook}
+                label="Facebook"
+                delay={0.3}
+              />
             </div>
           </div>
 

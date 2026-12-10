@@ -1,7 +1,5 @@
-import Header from "@/components/layout/Header";
+import type { Metadata } from "next";
 import Footer from "@/components/layout/Footer";
-
-// import { Roles } from "@/components/home/Roles";
 import Hero1 from "@/components/home/Hero1";
 import TrustedBy from "@/components/home/TrustedBy";
 import AboutUs from "@/components/home/AboutUs";
@@ -11,6 +9,21 @@ import HowItWorks from "@/components/home/HowItWorks";
 import TrustingUs from "@/components/home/TrustingUs";
 import GetApp from "@/components/home/GetApp";
 import ScanApp from "@/components/home/ScanApp";
+
+export const metadata: Metadata = {
+  title: "Oga Mechanic Global - Auto Repair, Car Marketplace & Mobility in Nigeria",
+  description:
+    "Never get stranded again. Connect with verified mechanics, 24/7 emergency towing, genuine auto spare parts, car sales, rentals, and rides across Nigeria in one app.",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: "Oga Mechanic Global - Auto Repair, Car Marketplace & Mobility in Nigeria",
+    description:
+      "Never get stranded again. Connect with verified mechanics, 24/7 emergency towing, genuine auto spare parts, car sales, rentals, and rides across Nigeria.",
+    url: "https://www.ogamechanic.org",
+  },
+};
 
 export default function Home() {
   return (
