@@ -9,23 +9,23 @@ import { routes } from "@/constant/routes";
 const steps = [
     {
         step: "STEP 1",
-        title: "Choose User Type",
-        description: "Select whether you're a Car Owner, Driver/Rider, Mechanic, or Merchant to unlock the services designed just for you",
+        title: "Choose Your Role",
+        description: "Join as a Vehicle Owner, Verified Mechanic, Auto Merchant, or Vehicle Rental Partner to unlock the tools built for you.",
     },
     {
         step: "STEP 2",
-        title: "Sign up",
-        description: "Create your account to access all Oga Mechanic services, whether you're a car owner, driver, mechanic, or merchant.",
+        title: "Sign Up & Verify",
+        description: "Create your account in seconds with email or Google Sign-In. Service providers complete quick identity verification to build trust.",
     },
     {
         step: "STEP 3",
         title: "Select Your Service",
-        description: "Pick the service you need—buy/sell a car, find a mechanic, rent a car, order gas, or chat with a specialist.",
+        description: "Book a verified mechanic, shop genuine spare parts and cars, post a product request, run a VIN check, or rent a vehicle.",
     },
     {
         step: "STEP 4",
-        title: "Enjoy Your Service",
-        description: "Complete your request and experience reliable, fast, and convenient auto services every time.",
+        title: "Track & Complete",
+        description: "Follow live repair progress with arrival verification codes, chat directly with providers, and enjoy transparent service every time.",
     },
 ];
 

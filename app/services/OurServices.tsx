@@ -33,10 +33,10 @@ const services: Service[] = [
     },
     {
         id: "03",
-        title: "Mobility & Ride Services",
-        tagline: "Safe and Reliable Transportation",
+        title: "Product Requests & VIN Checks",
+        tagline: "Reverse Marketplace & Instant History Reports",
         description:
-            "Book trusted rides quickly and move around with ease. Enjoy comfortable transportation for daily commutes and special trips with verified drivers.",
+            "Can't find a specific part or car? Post a product request with your budget and receive offers directly from verified sellers. Run instant VIN checks to verify vehicle specs, recalls, and repair history.",
         image: images.ride,
     },
     {
@@ -109,17 +109,11 @@ const OurServices = () => {
                             </h2>
 
                             <p className="text-gray-400 text-lg leading-relaxed max-w-lg mb-8">
-                                Oga Mechanic brings all automobile
-                                services into one seamless platform
-                                designed for convenience and reliability.
-                                From buying and selling cars, accessing
-                                genuine spare parts, finding skilled mechanics,
-                                and chatting with auto specialists, to booking rides,
-                                renting vehicles, and ordering gas, we make vehicle
-                                ownership and mobility easier. With trusted professionals,
-                                flexible pricing, and a user-friendly experience,
-                                Oga Mechanic ensures you get
-                                quality service at every step.
+                                Oga Mechanic brings all automobile services into one seamless platform
+                                designed for convenience and reliability. From buying and selling cars,
+                                sourcing genuine OEM spare parts, posting product requests, and running
+                                instant VIN checks, to booking verified mechanics, renting vehicles, and
+                                requesting 24/7 towing vans, we make vehicle ownership simpler and safer.
                             </p>
 
                             <button 

@@ -11,16 +11,16 @@ import GetApp from "@/components/home/GetApp";
 import ScanApp from "@/components/home/ScanApp";
 
 export const metadata: Metadata = {
-  title: "Oga Mechanic Global - Auto Repair, Car Marketplace & Mobility in Nigeria",
+  title: "Oga Mechanic Global - Auto Repair, Car Marketplace & Vehicle Services in Nigeria",
   description:
-    "Never get stranded again. Connect with verified mechanics, 24/7 emergency towing, genuine auto spare parts, car sales, rentals, and rides across Nigeria in one app.",
+    "Never get stranded again. Connect with verified mechanics, 24/7 emergency towing, genuine OEM spare parts, car sales, vehicle rentals, product requests, and VIN history checks in one app.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Oga Mechanic Global - Auto Repair, Car Marketplace & Mobility in Nigeria",
+    title: "Oga Mechanic Global - Auto Repair, Car Marketplace & Vehicle Services in Nigeria",
     description:
-      "Never get stranded again. Connect with verified mechanics, 24/7 emergency towing, genuine auto spare parts, car sales, rentals, and rides across Nigeria.",
+      "Never get stranded again. Connect with verified mechanics, 24/7 emergency towing, genuine OEM spare parts, car sales, vehicle rentals, product requests, and VIN history checks in one app.",
     url: "https://www.ogamechanic.org",
   },
 };

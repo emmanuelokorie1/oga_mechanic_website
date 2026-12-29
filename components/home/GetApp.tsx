@@ -53,8 +53,7 @@ const GetApp = () => {
 
               {/* Description */}
               <p className="text-base sm:text-lg lg:text-xl text-white/90 mb-8 sm:mb-10 leading-relaxed max-w-xl">
-                Start earning money today by unlocking the power of your savings
-                with our platform&apos;s competitive interest rates.
+                Book verified mechanics with live repair tracking, shop genuine OEM spare parts and inspected cars, post product requests, check VIN history, and rent vehicles from one app.
               </p>
 
               {/* Store Buttons */}

@@ -26,11 +26,11 @@ export const SITE_URL = "https://www.ogamechanic.org";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Oga Mechanic Global - Auto Repair, Car Marketplace & Mobility in Nigeria",
+    default: "Oga Mechanic Global - Auto Repair, Car Marketplace & Vehicle Services in Nigeria",
     template: "%s | Oga Mechanic Global",
   },
   description:
-    "Africa's complete automotive and mobility platform in Nigeria. Find verified mechanics, 24/7 towing, buy & sell cars and genuine spare parts, rent vehicles, and book rides in one app.",
+    "Nigeria's complete automotive platform. Find verified mechanics, 24/7 towing, buy & sell cars and genuine OEM spare parts, post product requests, check VIN history, and rent vehicles in one app.",
   keywords: [
     "Oga Mechanic",
     "Oga Mechanic Global",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     "buy and sell cars Nigeria",
     "genuine auto spare parts Nigeria",
     "car rental Abuja",
-    "ride booking Nigeria",
+    "VIN check Nigeria",
     "vehicle maintenance Nigeria",
   ],
   authors: [{ name: "Oga Mechanic Global", url: SITE_URL }],
@@ -56,9 +56,9 @@ export const metadata: Metadata = {
     telephone: false,
   },
   openGraph: {
-    title: "Oga Mechanic Global - Auto Repair, Car Marketplace & Mobility in Nigeria",
+    title: "Oga Mechanic Global - Auto Repair, Car Marketplace & Vehicle Services in Nigeria",
     description:
-      "Find verified mechanics, 24/7 emergency towing, buy & sell cars and genuine spare parts, rent vehicles, and book rides — all in one app.",
+      "Find verified mechanics, 24/7 emergency towing, buy & sell cars and genuine spare parts, post product requests, check VIN history, and rent vehicles in one app.",
     url: SITE_URL,
     siteName: "Oga Mechanic Global",
     locale: "en_NG",
@@ -66,9 +66,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Oga Mechanic Global - Auto Repair, Car Marketplace & Mobility in Nigeria",
+    title: "Oga Mechanic Global - Auto Repair, Car Marketplace & Vehicle Services in Nigeria",
     description:
-      "Find verified mechanics, 24/7 emergency towing, buy & sell cars and spare parts, rent vehicles, and book rides in one app.",
+      "Find verified mechanics, 24/7 emergency towing, buy & sell cars and spare parts, check VIN history, and rent vehicles in one app.",
     site: "@ogamechanicglobal",
     creator: "@ogamechanicglobal",
   },

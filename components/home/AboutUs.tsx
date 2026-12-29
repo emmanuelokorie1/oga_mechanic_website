@@ -72,9 +72,7 @@ const AboutUs = () => {
                         <div className='flex flex-col md:flex-row justify-between gap-6'>
                             {/* Description */}
                             <p className="text-gray-600 leading-relaxed text-lg w-full md:w-[60%]">
-                                Explore cars for sale, connect with skilled mechanics, rent vehicles,
-                                order gas, and chat with auto specialists. Oga Mechanic puts every
-                                auto service you need at your fingertips.
+                                Explore inspected cars and OEM spare parts, book verified mechanics with live repair tracking, post product requests, run instant VIN history checks, rent vehicles, and chat with auto specialists. Oga Mechanic puts every auto service you need at your fingertips.
                             </p>
 
                             {/* CTA Button */}

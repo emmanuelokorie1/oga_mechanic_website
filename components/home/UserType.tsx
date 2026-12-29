@@ -8,59 +8,59 @@ import { Users, Car, Wrench, Store } from "lucide-react";
 
 const types = [
   {
-    title: "Primary Users",
+    title: "Vehicle Owners",
     description: "What they do:",
     items: [
-      "Access all services on Oga Mechanic",
-      "Buy or sell cars",
-      "Rent vehicles",
-      "Order gas",
-      "Find trusted mechanics",
-      "Chat with auto specialists",
+      "Book verified mechanics with live repair tracking",
+      "Buy genuine OEM spare parts and inspected cars",
+      "Post product requests and compare seller offers",
+      "Run instant VIN history checks",
+      "Rent vehicles or request 24/7 towing vans",
+      "Chat directly with sellers, mechanics, and specialists",
     ],
     image: images.user,
-    tag: "1M+ USERS",
+    tag: "CAR OWNERS",
     icon: Users,
     gradient: "from-primary to-orange-600",
-  },
-  {
-    title: "Drivers & Riders",
-    description: "What they do:",
-    items: [
-      "Accept ride requests (drivers) or book rides (riders)",
-      "Track trips in real-time",
-      "Manage earnings and trip history (drivers)",
-    ],
-    image: images.driver,
-    tag: "900+ USERS",
-    icon: Car,
-    gradient: "from-orange-600 to-amber-600",
   },
   {
     title: "Mechanics",
     description: "What they do:",
     items: [
-      "Receive service requests from car owners",
-      "Manage availability, pricing, and bookings",
-      "Build trust through ratings and reviews",
+      "Receive verified roadside and workshop repair requests",
+      "Manage active jobs, arrival codes, and extra fault approvals",
+      "Track earnings, ratings, and vehicle specializations",
     ],
     image: images.mechanic,
-    tag: "5K+ USERS",
+    tag: "VERIFIED PROS",
     icon: Wrench,
     gradient: "from-red-700 to-primary",
   },
   {
-    title: "Merchants",
+    title: "Auto Merchants",
     description: "What they do:",
     items: [
-      "List vehicles or auto products for sale",
-      "Manage inventory and pricing",
-      "Connect directly with serious buyers",
+      "List genuine spare parts and inspected vehicles for sale",
+      "Reply to live buyer product requests with matching inventory",
+      "Build a verified store profile and connect with serious buyers",
     ],
     image: images.merchant,
-    tag: "1K+ USERS",
+    tag: "SPARE PARTS & CARS",
     icon: Store,
     gradient: "from-amber-600 to-orange-600",
+  },
+  {
+    title: "Vehicle Rental Partners",
+    description: "What they do:",
+    items: [
+      "List self-drive, chauffeured, and towing fleet vehicles",
+      "Manage rental availability and pricing from one dashboard",
+      "Receive direct inquiries and bookings from verified renters",
+    ],
+    image: images.driver,
+    tag: "RENTAL FLEETS",
+    icon: Car,
+    gradient: "from-orange-600 to-amber-600",
   },
 ];
 
@@ -86,7 +86,7 @@ const UserType = () => {
             Built For <span className="text-primary">Everyone</span>
           </h2>
           <p className="text-gray-600 max-w-3xl mx-auto text-lg leading-relaxed">
-            Oga Mechanic is built for everyone in the auto ecosystem. Car owners, drivers, riders, mechanics, and merchants can access the right services, anytime, anywhere.
+            Oga Mechanic is built for everyone in the auto ecosystem. Vehicle owners, verified mechanics, spare parts and car merchants, and rental fleet partners can access the right tools anytime, anywhere.
           </p>
         </motion.div>
 

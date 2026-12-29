@@ -4,13 +4,13 @@ import React from "react";
 import { motion } from "framer-motion";
 import { 
   Car, 
-  Calendar, 
+  Megaphone, 
   Wrench, 
   CarFront, 
   MessageCircle, 
   Cog, 
-  Fuel, 
-  DollarSign 
+  ShieldCheck, 
+  Truck 
 } from "lucide-react";
 
 /**
@@ -19,44 +19,44 @@ import {
  */
 const features = [
   {
-    title: "Luxurious Car Rentals",
-    description: "Flexible car rentals for any need is provided seamlessly for you in the mobile app.",
-    icon: Car,
-  },
-  {
-    title: "Easy Ride Booking Services",
-    description: "Get where you need to go effortlessly. Reliable drivers, real-time tracking, and smooth payments at your fingertips.",
-    icon: Calendar,
-  },
-  {
     title: "Find a Mechanic",
-    description: "Book trusted and professional mechanics anytime, any-day for your car repairs",
+    description: "Book verified roadside and workshop mechanics with live tracking, arrival verification codes, and transparent repair approvals.",
     icon: Wrench,
   },
   {
-    title: "Car Sales",
-    description: "Explore, compare, and purchase cars from trusted sellers, quick and secure.",
-    icon: CarFront,
-  },
-  {
-    title: "Chat a Specialist",
-    description: "Get instant advice from certified auto specialists—diagnostics, guidance, and recommendations at your fingertips.",
-    icon: MessageCircle,
-  },
-  {
     title: "Spare Parts Sales",
-    description: "Find genuine spare parts from verified sellers to keep your vehicle running smoothly.",
+    description: "Shop genuine OEM spare parts from verified sellers, filter by price or vehicle model, and contact merchants directly.",
     icon: Cog,
   },
   {
-    title: "Gas Sales",
-    description: "Order gas quickly and reliably from trusted suppliers, delivered to your location.",
-    icon: Fuel,
+    title: "Car Sales & Bidding",
+    description: "Explore inspected vehicles from verified sellers, compare listings, and bid or connect directly in the app.",
+    icon: CarFront,
   },
   {
-    title: "Flexible Pricing",
-    description: "Pay only for what you need. Oga Mechanic's flexible plans make auto services simple, fair, and budget-friendly.",
-    icon: DollarSign,
+    title: "Product Requests",
+    description: "Need a specific part or car? Post a request with your budget and vehicle details, and receive matching offers from verified sellers.",
+    icon: Megaphone,
+  },
+  {
+    title: "VIN History Checks",
+    description: "Run instant VIN verification to inspect factory specifications, recalls, and verified Oga Mechanic repair history.",
+    icon: ShieldCheck,
+  },
+  {
+    title: "Vehicle Rentals",
+    description: "Rent self-drive or chauffeured vehicles with transparent daily pricing and direct booking inside the app.",
+    icon: Car,
+  },
+  {
+    title: "24/7 Towing Vans",
+    description: "Stranded on the road? Request emergency towing and flatbed haulage to get your vehicle to safety fast.",
+    icon: Truck,
+  },
+  {
+    title: "Chat a Specialist",
+    description: "Get direct guidance from auto specialists and Oga Mechanic support whenever you need technical advice.",
+    icon: MessageCircle,
   },
 ];
 

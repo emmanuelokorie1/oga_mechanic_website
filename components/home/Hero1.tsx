@@ -82,7 +82,7 @@ const Hero1 = () => {
                         className="mb-10 max-w-3xl"
                     >
                         <p className="text-base md:text-lg lg:text-xl text-gray-200 leading-relaxed mb-6 pr-0 lg:pr-[4rem]">
-                            Africa&apos;s first complete automotive & mobility ecosystem connecting car owners, drivers, mechanics, towing, spare parts, logistics, and car sales into <span className="text-white font-bold text-xl lg:text-2xl block mt-2">ONE powerful app.</span>
+                            Africa&apos;s complete automotive ecosystem connecting car owners, verified mechanics, towing vans, genuine OEM spare parts, car sales, vehicle rentals, and VIN verification into <span className="text-white font-bold text-xl lg:text-2xl block mt-2">ONE powerful app.</span>
                         </p>
 
                     </motion.div>
