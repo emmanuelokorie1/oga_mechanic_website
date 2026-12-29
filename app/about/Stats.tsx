@@ -2,15 +2,15 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { Users, Wrench, Car, Store, MapPin, Star } from "lucide-react";
+import { ShieldCheck, Wrench, Car, Store, Clock, Layers } from "lucide-react";
 
 const stats = [
-  { label: "Verified Mechanics", value: "500+", icon: Wrench },
-  { label: "Pro Drivers & Riders", value: "1.2k+", icon: Car },
-  { label: "Auto Merchants", value: "300+", icon: Store },
-  { label: "Happy Users", value: "10k+", icon: Users },
-  { label: "Cities Covered", value: "15+", icon: MapPin },
-  { label: "Satisfaction Rate", value: "98%", icon: Star },
+  { label: "Roadside & Towing", value: "24/7", icon: Clock },
+  { label: "Verified Providers", value: "100%", icon: ShieldCheck },
+  { label: "Genuine Spare Parts", value: "OEM", icon: Store },
+  { label: "Repair Tracking", value: "Live", icon: Wrench },
+  { label: "VIN History Checks", value: "Instant", icon: Car },
+  { label: "Auto Ecosystem", value: "4-in-1", icon: Layers },
 ];
 
 const Stats = () => {

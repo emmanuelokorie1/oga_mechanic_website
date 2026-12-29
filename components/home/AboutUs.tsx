@@ -6,10 +6,10 @@ import { CTAButton } from '../ui/CTAButton';
 import { routes } from "@/constant/routes";
 
 const stats = [
-    { value: '2.5K', suffix: '+', label: 'Ride bookings', color: 'text-primary' },
-    { value: '300', suffix: '+', label: 'Cars rented out', color: 'text-gray-800' },
-    { value: '99', suffix: '%', label: 'Happy users', color: 'text-gray-800' },
-    { value: '50', suffix: '+', label: 'Daily bookings', color: 'text-gray-800' },
+    { value: '24/7', suffix: '', label: 'Mechanic & towing', color: 'text-primary' },
+    { value: '100', suffix: '%', label: 'Verified providers', color: 'text-gray-800' },
+    { value: 'OEM', suffix: '', label: 'Genuine spare parts', color: 'text-gray-800' },
+    { value: '4-in-1', suffix: '', label: 'Auto ecosystem', color: 'text-gray-800' },
 ];
 
 const AboutUs = () => {
