@@ -29,7 +29,7 @@ const SignupSchema = Yup.object().shape({
 });
 
 const highlights = [
-  "Free for vehicle owners — pay only for bookings",
+  "Free for vehicle owners, pay only for bookings",
   "Verified mechanics with arrival safety codes",
   "Genuine OEM parts, inspected cars & free VIN checks",
 ];
