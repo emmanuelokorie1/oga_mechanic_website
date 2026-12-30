@@ -3,16 +3,16 @@ import ServicesContent from "./ServicesContent";
 import { BreadcrumbJsonLd, JsonLdScript } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Auto Services — Mechanics, Towing, Car Sales & Rentals",
+  title: "Auto Services — Mechanics, OEM Parts, VIN Checks, Rentals & Towing",
   description:
-    "Explore Oga Mechanic Global services in Nigeria: verified mechanic repairs and diagnostics, 24/7 emergency car towing, vehicle & spare parts marketplace, car rentals, rides, and expert auto support.",
+    "Explore Oga Mechanic Global services in Nigeria: verified mechanic repairs with live tracking, genuine OEM spare parts & car sales, Product Requests, instant VIN checks, car rentals, and 24/7 towing.",
   alternates: {
     canonical: "/services",
   },
   openGraph: {
     title: "Auto Services | Oga Mechanic Global",
     description:
-      "Verified auto repairs, 24/7 towing, vehicle & spare parts marketplace, car rentals, ride services, and real-time expert support in Nigeria.",
+      "Verified mechanics, genuine OEM spare parts, Product Requests, instant VIN history checks, car rentals, and 24/7 emergency towing in Nigeria.",
     url: "https://www.ogamechanic.org/services",
   },
 };
@@ -49,9 +49,9 @@ const servicesSchema = {
       position: 3,
       item: {
         "@type": "Service",
-        name: "Mobility & Ride Services",
+        name: "Product Requests & VIN Checks",
         description:
-          "Book safe, reliable rides with verified drivers for daily commutes and special trips.",
+          "Post a product request with your budget to receive direct offers from verified auto merchants, and run instant VIN checks for factory specs, recalls, and vehicle history.",
         areaServed: "NG",
       },
     },

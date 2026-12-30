@@ -1,94 +1,122 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { PlusCircle, MinusCircle, Mail } from "lucide-react";
-import { email, faqData } from "@/constant/data";
+import { ChevronDown, Mail, Phone } from "lucide-react";
+import { email, phone, faqData } from "@/constant/data";
 
 const FAQ = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+
+  useEffect(() => {
+    if (window.location.hash === "#faq") {
+      const el = document.getElementById("faq");
+      if (el) {
+        setTimeout(() => {
+          el.scrollIntoView({ behavior: "smooth" });
+        }, 120);
+      }
+    }
+  }, []);
 
   const toggleFAQ = (index: number) => {
     setOpenIndex(openIndex === index ? null : index);
   };
 
   return (
-    <section className="w-full bg-white py-20 lg:py-32">
+    <section id="faq" className="w-full bg-white py-20 lg:py-28 scroll-mt-16">
       <div className="container mx-auto px-6">
-        
         {/* Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16 space-y-4">
-             <h4 className="text-red-600 font-bold tracking-widest uppercase text-sm">
-                SUPPORT & HELP
-              </h4>
-              <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 leading-tight">
-                Frequently Asked <span className="text-red-600">Questions</span>
-              </h2>
-              <p className="text-gray-500 text-lg">
-                Find answers to common questions about Oga Mechanic service, payments, and safety.
-              </p>
+        <div className="text-center max-w-2xl mx-auto mb-12 space-y-3">
+          <p className="text-red-600 font-bold tracking-widest uppercase text-xs">
+            Support & Help
+          </p>
+          <h2 className="text-3xl lg:text-5xl font-bold text-gray-900 leading-tight">
+            Frequently Asked <span className="text-red-600">Questions</span>
+          </h2>
+          <p className="text-gray-500 text-base lg:text-lg">
+            Clear answers about mechanic bookings, spare parts, VIN checks, and seller accounts.
+          </p>
         </div>
 
         {/* Accordion List */}
-        <div className="max-w-3xl mx-auto space-y-4">
-             {faqData.map((item, index) => (
-              <div 
-                key={index} 
-                className={`border border-gray-100 rounded-2xl overflow-hidden transition-all duration-300 ${openIndex === index ? 'bg-white shadow-lg ring-1 ring-gray-100' : 'bg-gray-50/50 hover:bg-gray-50'}`}
+        <div className="max-w-3xl mx-auto divide-y divide-gray-100 border border-gray-200/80 rounded-2xl bg-white overflow-hidden">
+          {faqData.map((item, index) => {
+            const isOpen = openIndex === index;
+            return (
+              <div
+                key={index}
+                className={`transition-colors duration-200 ${
+                  isOpen ? "bg-gray-50/60" : "bg-white hover:bg-gray-50/40"
+                }`}
               >
                 <button
                   onClick={() => toggleFAQ(index)}
-                  className="w-full flex items-center justify-between p-6 md:p-8 text-left cursor-pointer focus:outline-none"
+                  className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer focus:outline-none"
                 >
-                  <span className={`text-lg md:text-xl font-bold transition-colors ${openIndex === index ? 'text-gray-900' : 'text-gray-600'}`}>
+                  <span className="text-base md:text-lg font-bold text-gray-900">
                     {item.question}
                   </span>
-                  <div className={`shrink-0 transition-transform duration-300 ${openIndex === index ? 'rotate-180 text-red-600' : 'text-gray-400'}`}>
-                       <PlusCircle className={`w-6 h-6 ${openIndex === index ? "hidden" : "block"}`} />
-                       <MinusCircle className={`w-6 h-6 ${openIndex === index ? "block" : "hidden"}`} />
-                  </div>
+                  <span
+                    className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-all duration-200 ${
+                      isOpen
+                        ? "bg-red-50 text-red-600 rotate-180"
+                        : "bg-gray-100 text-gray-500"
+                    }`}
+                  >
+                    <ChevronDown className="w-4 h-4" />
+                  </span>
                 </button>
-                
+
                 <AnimatePresence initial={false}>
-                  {openIndex === index && (
+                  {isOpen && (
                     <motion.div
                       initial={{ height: 0, opacity: 0 }}
                       animate={{ height: "auto", opacity: 1 }}
                       exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.3, ease: "easeInOut" }}
+                      transition={{ duration: 0.22, ease: "easeOut" }}
+                      className="overflow-hidden"
                     >
-                      <div className="px-6 md:px-8 pb-8 text-gray-500 leading-relaxed md:text-base text-sm border-t border-gray-50 pt-4">
+                      <div className="px-6 pb-6 text-gray-600 leading-relaxed text-sm md:text-base">
                         {item.answer}
                       </div>
                     </motion.div>
                   )}
                 </AnimatePresence>
               </div>
-            ))}
+            );
+          })}
         </div>
 
         {/* Contact CTA */}
-        <div className="max-w-4xl mx-auto mt-20">
-            <div className="bg-[#0F0F0F] rounded-3xl p-8 md:p-12 text-center text-white relative overflow-hidden">
-                 <div className="absolute top-0 right-0 w-64 h-64 bg-red-600 rounded-full blur-[100px] opacity-20 pointer-events-none" />
-                 <div className="absolute bottom-0 left-0 w-64 h-64 bg-blue-600 rounded-full blur-[100px] opacity-10 pointer-events-none" />
-                 
-                 <div className="relative z-10 flex flex-col items-center">
-                    <h3 className="text-2xl md:text-3xl font-bold mb-4">Still have questions?</h3>
-                    <p className="text-gray-400 mb-8 max-w-xl mx-auto">
-                        Can&apos;t find the answer you&apos;re looking for? Please chat to our friendly team.
-                    </p>
-                    <a 
-                        href={`mailto:${email}`}
-                        className="inline-flex items-center gap-2 bg-white text-gray-900 px-8 py-3 rounded-xl font-bold hover:bg-gray-100 transition-colors"
-                    >
-                        <Mail className="w-5 h-5" />
-                        Get in touch
-                    </a>
-                 </div>
+        <div className="max-w-3xl mx-auto mt-12">
+          <div className="bg-[#0F172A] rounded-2xl p-8 md:p-10 flex flex-col md:flex-row items-center justify-between gap-6 text-white border border-white/10">
+            <div className="text-center md:text-left">
+              <h3 className="text-xl md:text-2xl font-bold mb-1.5">
+                Still have questions?
+              </h3>
+              <p className="text-gray-400 text-sm md:text-base">
+                Reach out to the Oga Mechanic support team directly.
+              </p>
             </div>
+            <div className="flex flex-wrap items-center justify-center gap-3 shrink-0">
+              <a
+                href={`mailto:${email}`}
+                className="inline-flex items-center gap-2 bg-white text-gray-900 px-5 py-3 rounded-xl text-sm font-bold hover:bg-gray-100 transition-colors"
+              >
+                <Mail className="w-4 h-4" />
+                Email Support
+              </a>
+              <a
+                href={`tel:${phone.replace(/\s+/g, "")}`}
+                className="inline-flex items-center gap-2 bg-white/10 text-white border border-white/15 px-5 py-3 rounded-xl text-sm font-bold hover:bg-white/15 transition-colors"
+              >
+                <Phone className="w-4 h-4" />
+                Call Us
+              </a>
+            </div>
+          </div>
         </div>
-
       </div>
     </section>
   );

@@ -15,7 +15,7 @@ const featuresLeft = [
   {
     title: "Trusted & Verified Professionals",
     description:
-      "We connect you only with skilled mechanics, drivers, and merchants you can rely on.",
+      "We connect you only with verified mechanics, auto merchants, and rental partners you can rely on.",
   },
   {
     title: "Simple & Easy to use Platform",

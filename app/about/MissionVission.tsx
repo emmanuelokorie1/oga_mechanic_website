@@ -11,13 +11,13 @@ const MissionVission = () => {
   const content = {
     vision: {
       title: "Our Vision",
-      text: "To become Africa's most trusted and comprehensive automobile services platform. We aim to redefine how people buy, maintain, and interact with vehicles, creating a connected and reliable auto ecosystem that empowers users and professionals alike.",
-      image: images.vision, // Placeholder as per plan
+      text: "To become Africa's most trusted automobile services platform, redefining how people repair, buy, verify, and manage vehicles with complete confidence.",
+      image: images.vision,
     },
     mission: {
       title: "Our Mission",
-      text: "To simplify and connect every automobile service in one reliable platform. We provide car owners, drivers, mechanics, and merchants with seamless access to buying and selling cars, finding trusted mechanics, renting vehicles, ordering gas, and chatting with auto specialists—making vehicle ownership and management fast, convenient, and trustworthy.",
-      image: images.mission, // Placeholder as per plan
+      text: "To bring every essential auto service into one transparent app. We connect vehicle owners, verified mechanics, spare parts merchants, and rental partners for live-tracked repairs, genuine OEM parts, inspected cars, VIN checks, and 24/7 towing.",
+      image: images.mission,
     },
   };
 

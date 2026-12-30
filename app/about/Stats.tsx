@@ -15,13 +15,7 @@ const stats = [
 
 const Stats = () => {
   return (
-    <section className="relative py-16 bg-gradient-to-r from-primary to-red-900 overflow-hidden">
-        {/* Background Pattern */}
-        <div className="absolute inset-0 opacity-10 pointer-events-none">
-             <div className="absolute -top-24 -left-24 w-96 h-96 bg-white rounded-full blur-[100px]" />
-             <div className="absolute -bottom-24 -right-24 w-96 h-96 bg-black rounded-full blur-[100px]" />
-             <div className="w-full h-full bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]" /> 
-        </div>
+    <section className="relative py-16 bg-gradient-to-r from-[#C80912] to-[#8F070E] overflow-hidden">
 
       <div className="container mx-auto px-6 relative z-10">
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 text-center text-white">

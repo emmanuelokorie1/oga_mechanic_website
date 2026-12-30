@@ -39,23 +39,35 @@ export const contactData = [
 
 export const faqData = [
     {
-        question: "What business sectors has Oga Mechanic built for?",
-        answer: "Oga Mechanic caters to a wide range of sectors including private vehicle owners, corporate fleets, logistics companies, and auto-dealerships. Our platform is designed to streamline auto care for anyone who needs reliable mechanic services."
+        question: "How do I book a verified mechanic?",
+        answer: "Open the Oga Mechanic app, tap Find a Mechanic, choose your service category, enter or pin your vehicle location, and add your car details. Nearby verified mechanics receive your request immediately and you can track their arrival live."
     },
     {
-        question: "How do I book a service?",
-        answer: "Booking is easy! Simply download our mobile app, sign up, and choose the service you need. You can schedule a repair, maintenance, or inspection at your convenience."
+        question: "How does live repair tracking and safety work?",
+        answer: "Every repair booking includes step-by-step live status tracking from request acceptance to completion. When your mechanic arrives, they confirm an arrival verification code with you, and any additional faults discovered during inspection require your direct approval in the app before extra work begins."
     },
     {
-        question: "Is there a warranty on repairs?",
-        answer: "Yes, we offer a warranty on all repairs carried out through our verified mechanics. The specific terms depend on the type of service and parts used, but we ensure quality and peace of mind."
+        question: "What if I can't find a specific spare part or car in the Shop?",
+        answer: "Use the Product Requests feature in the app. Post the part or vehicle you need along with your car details, reference photos, and target budget, and verified merchants who have it in stock will send matching offers straight to you."
     },
     {
-        question: "Can I track my vehicle repair status?",
-        answer: "Absolutely. Our app provides real-time updates on your vehicle's repair status, from pick-up to diagnosis and completion."
+        question: "How does VIN history verification work?",
+        answer: "Enter any 17-character Vehicle Identification Number in the app's VIN Search tool, or tap Check VIN on any listed vehicle, to view factory specifications, recall checks, and verified Oga Mechanic service history."
     },
     {
-        question: "Do you offer emergency roadside assistance?",
-        answer: "Yes, Oga Mechanic offers 24/7 emergency roadside assistance for breakdowns, flat tires, battery jumps, and more."
+        question: "How are mechanics and auto sellers verified?",
+        answer: "Every mechanic, spare parts merchant, and vehicle rental partner completes identity verification and profile review before they can accept jobs or publish listings on Oga Mechanic."
+    },
+    {
+        question: "Do you offer emergency towing and vehicle rentals?",
+        answer: "Yes. You can request emergency towing vans directly from the Home screen or browse self-drive and chauffeured rental vehicles with clear daily pricing."
+    },
+    {
+        question: "Can I join as a mechanic, sell cars or spare parts, or list my car for rent?",
+        answer: "Yes. Download the Oga Mechanic app, sign up, and complete identity verification for the role you want. Certified mechanics can accept nearby repair jobs, while verified merchants and vehicle owners can list spare parts, cars for sale, or rental vehicles (self-drive or chauffeured) directly from their seller dashboard."
+    },
+    {
+        question: "Is Oga Mechanic free to use?",
+        answer: "Yes. Vehicle owners use Oga Mechanic free and only pay for repairs, parts, or rentals they book (VIN checks and Product Requests are free). Verified mechanics pay no monthly fee, with a flat 20% platform commission taken only on completed jobs. Auto merchants and vehicle rental hosts get 2 free starter listings, then ₦15,000/month inside the app for unlimited listings."
     }
 ];

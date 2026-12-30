@@ -13,10 +13,7 @@ const ScanApp = () => {
     return (
         <section className="py-12 md:py-24 px-4 md:px-8 bg-white relative overflow-hidden">
             <div className="container mx-auto">
-                <div className="bg-gradient-to-br from-[#0A0A0A] to-[#1a1a1a] rounded-[2.5rem] md:rounded-[3.5rem] py-16 lg:py-0 px-6 md:px-12 lg:px-20 flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20 overflow-hidden relative shadow-2xl">
-                    
-                    {/* Background Glow Effect */}
-                    <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-primary/10 blur-[150px] rounded-full pointer-events-none mix-blend-screen" />
+                <div className="bg-[#0F172A] rounded-[2rem] md:rounded-[2.75rem] py-14 lg:py-0 px-6 md:px-12 lg:px-20 flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-16 overflow-hidden relative shadow-xl border border-white/10">
 
                     {/* Left Content */}
                     <motion.div 
@@ -27,10 +24,10 @@ const ScanApp = () => {
                         className="flex-1 w-full max-w-xl z-10 py-0 lg:py-24"
                     >
                         <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-6 leading-tight text-center lg:text-left tracking-tight">
-                            Get yourself a future as you take the endeavor to become the best
+                            Everything your vehicle needs, right in your pocket
                         </h2>
                         <p className="text-gray-400 text-base md:text-lg mb-10 md:mb-12 max-w-md mx-auto lg:mx-0 text-center lg:text-left leading-relaxed">
-                            We make sure we give you every single thing you need for your online study
+                            Book verified mechanics, track live repairs, source genuine spare parts and cars, or manage your workshop from one app.
                         </p>
 
                         {/* QR Code & Download Section */}
@@ -43,8 +40,8 @@ const ScanApp = () => {
 
                             <div className="flex flex-col gap-4 text-center md:text-left">
                                 <p className="text-white text-base font-medium leading-normal">
-                                    Scan to download Genius Home app now. <br />
-                                    <span className="text-gray-400 font-normal text-sm">Available on Appstore & Playstore.</span>
+                                    Get the Oga Mechanic app today. <br />
+                                    <span className="text-gray-400 font-normal text-sm">Available for iOS & Android.</span>
                                 </p>
                                 
                                 <div className="flex items-center justify-center md:justify-start gap-3">

@@ -143,24 +143,38 @@ const VerifyOtpPage = () => {
   return (
     <div className="flex min-h-screen bg-white">
       {/* Left Side - Image & overlay (Hidden on Mobile) */}
-      <div className="hidden lg:block w-[45%] relative overflow-hidden">
+      <div className="hidden lg:flex lg:w-[44%] relative overflow-hidden bg-[#0B0F17] flex-col justify-between p-12">
         <Image
-          src={images.signup} // Reusing signup image for consistency
+          src={images.signup}
           alt="Verification Cover"
           fill
+          sizes="44vw"
           className="object-cover"
           priority
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/20" />
-        
-        <div className="absolute bottom-0 left-0 p-12 text-white z-10">
-             <div className="mb-6">
-                <Image src={icons.logo} alt="Oga Mechanic" width={180} height={180} className="" />
-             </div>
-             <h2 className="text-4xl font-bold mb-4 leading-tight">Secure your account <br/> in seconds.</h2>
-             <p className="text-gray-300 text-lg max-w-md leading-relaxed">
-                Protecting your data and ensuring a safe experience is our top priority.
-             </p>
+        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/35" />
+
+        <Link href="/" className="relative z-10 inline-flex items-center gap-2.5 w-fit">
+          <Image
+            src={icons.logo2}
+            alt="Oga Mechanic"
+            width={32}
+            height={40}
+            className="h-8 w-auto object-contain"
+            priority
+          />
+          <span className="text-lg font-bold tracking-tight text-white">
+            Oga<span className="text-[#D30309]">Mechanic</span>
+          </span>
+        </Link>
+
+        <div className="relative z-10 text-white max-w-md">
+          <h2 className="text-3xl xl:text-4xl font-bold mb-3 leading-tight tracking-tight">
+            Almost there — verify your email.
+          </h2>
+          <p className="text-gray-300 text-sm xl:text-base leading-relaxed">
+            Once verified, download the Oga Mechanic mobile app and log in with your new account.
+          </p>
         </div>
       </div>
 

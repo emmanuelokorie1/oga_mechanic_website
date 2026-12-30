@@ -13,6 +13,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/delete-account",
   },
+  openGraph: {
+    title: "Delete Your Account | Oga Mechanic Global",
+    description:
+      "Instructions to permanently delete your Oga Mechanic mobile app account and personal data.",
+    url: "https://www.ogamechanic.org/delete-account",
+  },
 };
 
 const DeleteAccountPage = () => {

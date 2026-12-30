@@ -197,8 +197,9 @@ const Footer = () => {
             <ul className="space-y-4">
               <FooterLink href={routes.about}>About Us</FooterLink>
               <FooterLink href={routes.services}>Services</FooterLink>
-              <FooterLink href="#">Careers</FooterLink>
-              <FooterLink href="#">Press</FooterLink>
+              <FooterLink href={routes.fleets}>Fleet Solutions</FooterLink>
+              <FooterLink href={routes.careers}>Careers</FooterLink>
+              <FooterLink href={routes.press}>Press</FooterLink>
             </ul>
           </div>
 
@@ -206,10 +207,11 @@ const Footer = () => {
           <div className="lg:col-span-2">
             <h3 className="text-white font-bold mb-6">Resources</h3>
             <ul className="space-y-4">
-              <FooterLink href="#">Blog</FooterLink>
-              <FooterLink href="#">Mechanic Center</FooterLink>
-              <FooterLink href="#">Safety</FooterLink>
-              <FooterLink href={routes.terms}>Terms & Rules</FooterLink>
+              <FooterLink href={routes.blog}>Blog</FooterLink>
+              <FooterLink href={routes.mechanicCenter}>Mechanic Center</FooterLink>
+              <FooterLink href={routes.pricing}>Pricing & Plans</FooterLink>
+              <FooterLink href={routes.safety}>Safety</FooterLink>
+              <FooterLink href={`${routes.contact}#faq`}>FAQs</FooterLink>
             </ul>
           </div>
 
@@ -218,9 +220,10 @@ const Footer = () => {
             <h3 className="text-white font-bold mb-6">Support</h3>
             <ul className="space-y-4">
               <FooterLink href={routes.contact}>Contact Us</FooterLink>
-              <FooterLink href="#">Help Center</FooterLink>
+              <FooterLink href={routes.helpCenter}>Help Center</FooterLink>
               <FooterLink href={routes.privacy}>Privacy Policy</FooterLink>
               <FooterLink href={routes.terms}>Terms of Service</FooterLink>
+              <FooterLink href={routes.deleteAccount}>Delete Account</FooterLink>
             </ul>
           </div>
         </div>

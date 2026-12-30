@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { useFormik } from "formik";
 import * as Yup from "yup";
@@ -76,8 +77,9 @@ const ContactUs = () => {
         <section id="contact" className="w-full bg-gray-50/50">
             {/* Hero Section */}
             <PageHero 
-                image={images.contactHero}
+                image={images.expert}
                 title="Contact Us"
+                alt="Oga Mechanic customer support specialist"
             />
 
             {/* Main Content */}
@@ -91,18 +93,14 @@ const ContactUs = () => {
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.6 }}
-                        className="w-full lg:w-[40%] bg-[#0F0F0F] text-white p-10 lg:p-16 flex flex-col justify-between relative overflow-hidden"
+                        className="w-full lg:w-[40%] bg-[#0F172A] text-white p-10 lg:p-16 flex flex-col justify-between relative overflow-hidden"
                     >
-                         {/* Background Pattern */}
-                         <div className="absolute top-0 right-0 w-64 h-64 bg-red-600 rounded-full blur-[120px] opacity-20 pointer-events-none" />
-                         <div className="absolute bottom-0 left-0 w-64 h-64 bg-blue-600 rounded-full blur-[120px] opacity-10 pointer-events-none" />
-
                          <div className="relative z-10">
                             <h4 className="text-red-500 font-bold tracking-widest uppercase mb-6 text-sm">
                                 Contact Information
                             </h4>
-                            <h2 className="text-4xl font-bold mb-6 leading-tight">
-                                Let&apos;s start a <br /> <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-500">conversation</span>
+                            <h2 className="text-4xl font-bold mb-6 leading-tight text-white">
+                                Let&apos;s start a <br /> conversation
                             </h2>
                             <p className="text-gray-400 text-lg leading-relaxed mb-12">
                                 We&apos;d love to hear from you. Fill out the form or reach us via the details below.
@@ -145,6 +143,21 @@ const ContactUs = () => {
                                         </div>
                                     </div>
                                 ))}
+                            </div>
+                         </div>
+
+                         {/* Bottom Support Hours & Quick Links */}
+                         <div className="relative z-10 mt-12 pt-8 border-t border-white/10 space-y-4">
+                            <p className="text-xs text-gray-400 leading-relaxed">
+                                Support Desk: Mon to Fri, 8:00 AM – 5:00 PM WAT. Emergency roadside towing dispatch is available 24/7 inside the app.
+                            </p>
+                            <div className="flex flex-wrap items-center gap-4 text-xs font-semibold">
+                                <Link href="/pricing" className="text-white/80 hover:text-red-400 transition-colors">
+                                    Pricing &amp; Seller Plans →
+                                </Link>
+                                <Link href="/delete-account" className="text-white/60 hover:text-white transition-colors">
+                                    Account Deletion
+                                </Link>
                             </div>
                          </div>
                     </motion.div>

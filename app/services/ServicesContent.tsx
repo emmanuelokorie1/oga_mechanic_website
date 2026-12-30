@@ -12,12 +12,12 @@ const ServicesContent = () => {
   return (
     <main className="w-full bg-white">
       <PageHero
-        image={images.serviceHero}
-        title="Services"
-        alt="Oga Mechanic Global auto repair, towing, rentals, and car marketplace services"
+        image={images.car}
+        title="Our Services"
+        alt="Oga Mechanic automotive services in Nigeria"
       />
-      <WhyUs />
       <OurServices />
+      <WhyUs />
       <ScanApp />
       <Footer />
     </main>

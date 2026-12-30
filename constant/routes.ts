@@ -7,4 +7,13 @@ export const routes = {
     verifyOtp: "/verify-otp",
     terms: "/terms",
     privacy: "/privacy",
+    careers: "/careers",
+    press: "/press",
+    blog: "/blog",
+    mechanicCenter: "/mechanic-center",
+    safety: "/safety",
+    helpCenter: "/help-center",
+    deleteAccount: "/delete-account",
+    pricing: "/pricing",
+    fleets: "/fleets",
 };

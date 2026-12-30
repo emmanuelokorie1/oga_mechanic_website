@@ -61,7 +61,7 @@ const JsonLd = () => {
         email,
         telephone: phone,
         description:
-          "Africa's complete automotive and mobility ecosystem connecting car owners, drivers, verified mechanics, towing services, spare parts, rentals, and car sales in Nigeria.",
+          "Nigeria's complete automotive and mobility ecosystem connecting car owners, verified mechanics, genuine OEM spare parts merchants, VIN history checks, rentals, and 24/7 towing.",
         sameAs: socialLinks.map((s) => s.href),
         contactPoint: {
           "@type": "ContactPoint",
@@ -83,11 +83,49 @@ const JsonLd = () => {
         email,
         priceRange: "$$",
         address: postalAddress,
-        areaServed: {
-          "@type": "Country",
-          name: "Nigeria",
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: 9.0882,
+          longitude: 7.4934,
         },
+        openingHoursSpecification: [
+          {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+            ],
+            opens: "08:00",
+            closes: "17:00",
+          },
+        ],
+        areaServed: [
+          { "@type": "City", name: "Abuja" },
+          { "@type": "City", name: "Lagos" },
+          { "@type": "Country", name: "Nigeria" },
+        ],
         sameAs: socialLinks.map((s) => s.href),
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": `${SITE_URL}/#app`,
+        name: "Oga Mechanic",
+        operatingSystem: "iOS, Android",
+        applicationCategory: "UtilitiesApplication",
+        url: SITE_URL,
+        publisher: {
+          "@id": `${SITE_URL}/#organization`,
+        },
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "NGN",
+        },
+        description:
+          "Book verified mechanics with live repair tracking, buy genuine OEM spare parts and inspected cars, post product requests, run VIN checks, rent vehicles, and request 24/7 towing in Nigeria.",
       },
       {
         "@type": "WebSite",

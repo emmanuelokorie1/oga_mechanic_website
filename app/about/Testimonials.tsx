@@ -7,32 +7,32 @@ import { Quote, Star } from "lucide-react";
 const testimonials = [
   {
     name: "Chinedu Okafor",
-    role: "Car Owner",
+    role: "Car Owner, Lagos",
     content: "Oga Mechanic saved me when my car broke down on the mainland. The mechanic arrived in 20 minutes and fixed it perfectly. Highly recommended!",
     rating: 5
   },
   {
     name: "Sarah Adebayo",
-    role: "Business Owner",
+    role: "Fleet Owner, Abuja",
     content: "I use Oga Mechanic for my small fleet of delivery vans. Maintenance tracking is so easy now, and we've saved money on repairs.",
     rating: 5
   },
   {
     name: "Emeka Johnson",
-    role: "Driver",
+    role: "Vehicle Owner, Lagos",
     content: "Best app for finding genuine parts. No more fake spare parts issues for me. The verification process is real.",
     rating: 4
   },
   {
     name: "Tunde Bakare",
-    role: "Mechanic",
+    role: "Verified Mechanic, Ikeja",
     content: "Since joining Oga Mechanic, my customer base has grown. The app is easy to use and payments are always on time.",
     rating: 5
   },
   {
     name: "Adewale King",
-    role: "Car Dealer",
-    content: "Selling cars on this platform is stress-free. Serious buyers and a secure process. Kudos to the team!",
+    role: "Auto Merchant, Lekki",
+    content: "Selling cars and parts on this platform is stress-free. Serious buyers and a secure process. Kudos to the team!",
     rating: 5
   },
 ];

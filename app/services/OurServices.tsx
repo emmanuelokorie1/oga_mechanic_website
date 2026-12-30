@@ -1,194 +1,177 @@
 "use client";
 
 import React, { useState } from "react";
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 import { motion } from "framer-motion";
+import { ArrowUpRight, Check } from "lucide-react";
 import { images } from "@/constant";
 import ComingSoonModal from "@/components/ui/ComingSoonModal";
 
+import cardOemParts from "@/assets/images/services/card-oem-parts.webp";
+import cardVinCheck from "@/assets/images/services/card-vin-check.webp";
+import cardRentals from "@/assets/images/services/card-rentals.webp";
+import cardTowing from "@/assets/images/services/card-towing.webp";
+
 type Service = {
-    id: string;
-    title: string;
-    tagline: string;
-    description: string;
-    image: string;
+  slug: string;
+  title: string;
+  description: string;
+  highlights: string[];
+  image: string | StaticImageData;
 };
 
 const services: Service[] = [
-    {
-        id: "01",
-        title: "Vehicle Marketplace",
-        tagline: "Buy & Sell Cars and Spare Parts",
-        description:
-            "Discover quality vehicles and genuine spare parts from trusted sellers. Browse, compare, and make confident purchase decisions, or participate in car bidding for great deals.",
-        image: images.market,
-    },
-    {
-        id: "02",
-        title: "Vehicle Care & Support",
-        tagline: "Repairs, Servicing & Maintenance",
-        description:
-            "Connect with skilled mechanics for repairs, servicing, diagnostics, and routine maintenance. Track your car's repair history and get reliable support whenever issues arise.",
-        image: images.mechanic,
-    },
-    {
-        id: "03",
-        title: "Product Requests & VIN Checks",
-        tagline: "Reverse Marketplace & Instant History Reports",
-        description:
-            "Can't find a specific part or car? Post a product request with your budget and receive offers directly from verified sellers. Run instant VIN checks to verify vehicle specs, recalls, and repair history.",
-        image: images.ride,
-    },
-    {
-        id: "04",
-        title: "Car Rentals",
-        tagline: "Flexible Short-Term and Long-Term Rentals",
-        description:
-            "Rent vehicles that fit your lifestyle and budget. Choose from a wide range of cars with transparent pricing, flexible plans, and easy booking.",
-        image: images.rental,
-    },
-    {
-        id: "05",
-        title: "Expert Support",
-        tagline: "Chat with Auto Professionals",
-        description:
-            "Get real-time guidance from automobile experts. Ask questions, receive maintenance tips, and make smarter vehicle decisions backed by experience.",
-        image: images.expert,
-    },
-    {
-        id: "06",
-        title: "Car Towing Services",
-        tagline: "Emergency Roadside Assistance",
-        description:
-            "Stranded on the road? Get fast and reliable towing services 24/7. Our professional tow trucks safely transport your vehicle to your preferred location or nearest mechanic.",
-        image: images.towing,
-    },
-    // {
-    //     id: "07",
-    //     title: "Gas Services",
-    //     tagline: "On-Demand Gas Delivery",
-    //     description:
-    //         "Order gas conveniently through the platform and have it delivered safely to your location. Save time and avoid unnecessary trips.",
-    //     image: images.gas,
-    // },
+  {
+    slug: "find-mechanic",
+    title: "Find a Verified Mechanic",
+    description:
+      "Book vetted roadside and workshop mechanics near you with real-time arrival tracking and transparent repair approvals.",
+    highlights: [
+      "Live GPS arrival tracking",
+      "4-digit on-site arrival verification code",
+      "In-app approval before any extra repair starts",
+    ],
+    image: images.mechanic,
+  },
+  {
+    slug: "spare-parts",
+    title: "Genuine OEM Spare Parts",
+    description:
+      "Shop original parts from identity-verified merchants, filter by vehicle model or budget, and chat directly before paying.",
+    highlights: [
+      "Verified auto parts storefronts",
+      "Filter by car make, model, and price",
+      "Direct buyer-to-seller messaging",
+    ],
+    image: cardOemParts,
+  },
+  {
+    slug: "car-sales",
+    title: "Inspected Cars & Product Requests",
+    description:
+      "Browse inspected vehicles or post what you need with your budget and reference photos so verified sellers send offers straight to you.",
+    highlights: [
+      "Post a request for any hard-to-find part or car",
+      "Compare competing offers from verified merchants",
+      "Follow trusted sellers for new inventory",
+    ],
+    image: images.merchant,
+  },
+  {
+    slug: "vin-check",
+    title: "Instant VIN History Checks",
+    description:
+      "Check any 17-character Vehicle Identification Number before you pay to uncover factory specs, open recalls, and repair history.",
+    highlights: [
+      "Full factory build specifications",
+      "Open safety recall lookup",
+      "Verified Oga Mechanic service records",
+    ],
+    image: cardVinCheck,
+  },
+  {
+    slug: "vehicle-rentals",
+    title: "Vehicle Rentals",
+    description:
+      "Rent clean, inspected sedans and SUVs for business trips, airport pickups, or weekend travel with clear upfront daily rates.",
+    highlights: [
+      "Self-drive and chauffeured options",
+      "Transparent daily pricing",
+      "Direct booking from verified fleet partners",
+    ],
+    image: cardRentals,
+  },
+  {
+    slug: "towing",
+    title: "24/7 Towing & Specialist Chat",
+    description:
+      "Stranded on the road? Dispatch a flatbed towing van fast or message an auto specialist directly inside the app.",
+    highlights: [
+      "24/7 emergency flatbed dispatch",
+      "Direct chat with auto specialists",
+      "Safe transport to your preferred workshop",
+    ],
+    image: cardTowing,
+  },
 ];
 
 const OurServices = () => {
-    const [showModal, setShowModal] = useState(false);
+  const [showModal, setShowModal] = useState(false);
 
-    return (
-        <section
-            aria-labelledby="services-heading"
-            className="bg-[#050505] py-20 lg:py-32 text-white relative"
-        >
-            {/* Background Gradients */}
-            <div className="absolute top-0 left-0 w-full h-[500px] bg-gradient-to-b from-red-900/10 to-transparent pointer-events-none" />
+  return (
+    <section aria-labelledby="services-heading" className="bg-white py-16 lg:py-24">
+      <div className="max-w-7xl mx-auto px-6">
+        <h2 id="services-heading" className="sr-only">
+          Oga Mechanic Services
+        </h2>
 
-            <div className="container mx-auto px-6 relative z-10">
-                <div className="flex flex-col lg:flex-row gap-16 lg:gap-24">
-
-                    {/* Sticky Sidebar */}
-                    <div className="w-full lg:w-1/3 lg:sticky lg:top-32 self-start flex flex-col justify-center">
-                        <motion.div
-                            initial={{ opacity: 0, x: -50 }}
-                            whileInView={{ opacity: 1, x: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ duration: 0.6 }}
-                        >
-                            <h4 className="text-red-600 font-bold tracking-widest uppercase mb-6 flex items-center gap-2">
-                                <span className="w-8 h-0.5 bg-red-600 inline-block"></span>
-                                Our Services
-                            </h4>
-
-                            <h2
-                                id="services-heading"
-                                className="text-4xl md:text-5xl lg:text-6xl font-bold mb-8 leading-tight"
-                            >
-                                Everything Your <br />
-                                <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-500">Vehicle Needs</span>
-                            </h2>
-
-                            <p className="text-gray-400 text-lg leading-relaxed max-w-lg mb-8">
-                                Oga Mechanic brings all automobile services into one seamless platform
-                                designed for convenience and reliability. From buying and selling cars,
-                                sourcing genuine OEM spare parts, posting product requests, and running
-                                instant VIN checks, to booking verified mechanics, renting vehicles, and
-                                requesting 24/7 towing vans, we make vehicle ownership simpler and safer.
-                            </p>
-
-                            <button 
-                                onClick={() => setShowModal(true)}
-                                className="text-white border-b border-red-600 pb-1 hover:text-red-500 transition-colors w-fit"
-                            >
-                                Download the App &rarr;
-                            </button>
-                        </motion.div>
-                    </div>
-
-                    {/* Services List */}
-                    <div className="w-full lg:w-2/3 space-y-12">
-                        {services.map((service, index) => (
-                            <motion.div
-                                key={service.id}
-                                initial={{ opacity: 0, y: 50 }}
-                                whileInView={{ opacity: 1, y: 0 }}
-                                viewport={{ once: true, margin: "-100px" }}
-                                transition={{ duration: 0.6, delay: index * 0.1 }}
-                                className="group relative bg-[#0F0F0F] rounded-[2rem] p-8 md:p-12 overflow-hidden hover:bg-[#141414] transition-colors duration-500 border border-white/5"
-                            >
-                                {/* Left Red Accent Line */}
-                                <div className="absolute left-0 top-12 bottom-12 w-1 bg-red-600 rounded-r-full" />
-
-                                {/* Header */}
-                                <div className="flex items-center gap-4 mb-8 pl-4">
-                                    <span className="text-red-600 font-bold text-4xl leading-none font-mono">
-                                        {service.id}
-                                    </span>
-                                    <div className="h-px bg-white/20 flex-1 border-t border-dashed border-gray-600 mx-4" />
-                                    <span className="text-gray-500 text-sm tracking-widest uppercase">Services</span>
-                                </div>
-
-                                {/* Content */}
-                                <div className="flex flex-col md:flex-row gap-8 items-center pl-4">
-
-                                    {/* Image */}
-                                    <div className="relative h-[220px] w-full md:w-[260px] shrink-0 rounded-2xl overflow-hidden shadow-2xl">
-                                        <Image
-                                            src={service.image}
-                                            alt={service.title}
-                                            fill
-                                            className="object-cover transition-transform duration-700 group-hover:scale-110"
-                                        />
-                                        {/* Image Overlay */}
-                                        <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500" />
-                                    </div>
-
-                                    {/* Text */}
-                                    <div className="flex-1 space-y-3">
-                                        <h3 className="text-2xl md:text-3xl font-bold text-white group-hover:text-red-500 transition-colors">
-                                            {service.title}
-                                        </h3>
-
-                                        <h4 className="text-gray-300 font-medium text-lg">
-                                            {service.tagline}
-                                        </h4>
-
-                                        <p className="text-gray-500 leading-relaxed text-sm md:text-base pt-2">
-                                            {service.description}
-                                        </p>
-                                    </div>
-                                </div>
-                            </motion.div>
-                        ))}
-                    </div>
-
+        <div className="divide-y divide-gray-100">
+          {services.map((service, index) => {
+            const isReversed = index % 2 === 1;
+            return (
+              <motion.div
+                key={service.slug}
+                id={service.slug}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-60px" }}
+                transition={{ duration: 0.5 }}
+                className={`py-14 lg:py-20 first:pt-4 last:pb-4 flex flex-col ${
+                  isReversed ? "lg:flex-row-reverse" : "lg:flex-row"
+                } items-center gap-10 lg:gap-16 scroll-mt-28`}
+              >
+                {/* Large Crisp Editorial Image */}
+                <div className="w-full lg:w-1/2">
+                  <div className="relative w-full h-[300px] sm:h-[380px] rounded-3xl overflow-hidden bg-gray-100">
+                    <Image
+                      src={service.image}
+                      alt={service.title}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      className="object-cover"
+                    />
+                  </div>
                 </div>
-            </div>
 
-            {/* Modal */}
-            <ComingSoonModal isOpen={showModal} onClose={() => setShowModal(false)} />
-        </section>
-    );
+                {/* Clean Direct Typography (No cards, no dark boxes) */}
+                <div className="w-full lg:w-1/2 max-w-xl">
+                  <h3 className="text-3xl sm:text-4xl font-bold text-gray-950 tracking-tight leading-tight mb-4">
+                    {service.title}
+                  </h3>
+                  <p className="text-gray-600 text-base sm:text-lg leading-relaxed mb-6">
+                    {service.description}
+                  </p>
+
+                  <ul className="space-y-2.5 mb-8">
+                    {service.highlights.map((item) => (
+                      <li
+                        key={item}
+                        className="flex items-center gap-3 text-sm sm:text-base text-gray-800"
+                      >
+                        <Check className="w-4 h-4 text-[#D30309] shrink-0" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <button
+                    type="button"
+                    onClick={() => setShowModal(true)}
+                    className="group cursor-pointer inline-flex items-center gap-2 text-sm font-semibold text-gray-950 hover:text-[#D30309] transition-colors"
+                  >
+                    <span>Get started in the app</span>
+                    <ArrowUpRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </button>
+                </div>
+              </motion.div>
+            );
+          })}
+        </div>
+      </div>
+
+      <ComingSoonModal isOpen={showModal} onClose={() => setShowModal(false)} />
+    </section>
+  );
 };
 
 export default OurServices;
